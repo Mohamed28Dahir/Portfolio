@@ -1,0 +1,87 @@
+# Portfolio build checklist
+
+## Reference-inspired redesign
+
+- [x] Replace the active source with MohamedPortfolio.zip and use client/src/images for every image import, documenting each use separately.
+- [ ] Create and verify a deployable source archive named exactly Mohamed Portfolio.zip.
+- [ ] Include the exact client/src/images folder and LOCAL_IMAGE_REFERENCES.md in the downloadable archive.
+- [x] Verify the latest Netlify configuration, redirect rules, asset paths, and production publish output before deployment.
+- [x] Provide one clear latest-version deployment handoff so the code changed in the portfolio is the code deployed to Netlify.
+- [x] Confirm light mode opens by default for new visitors, with dark mode available only through the moon/sun switch.
+- [x] Use the supplied professional profile image as the sole Home hero introduction and remove the duplicate name, role, and LinkedIn-style preview.
+- [x] Remove duplicated Home hero name and role text, then place the clean profile image at the top as the primary introduction.
+- [x] Move the Home-page LinkedIn profile preview lower below the navbar and name area, with enough clearance to remain visible in the deployed browser.
+- [x] Restore light mode as the default and keep dark mode available only through the user-controlled theme switch.
+- [x] Validate the named make-images asset collection and the portfolio image paths used by the deployed build.
+- [x] Prepare the latest dark portfolio build for Netlify with portable redirect rules and documented deployment settings.
+- [x] Fix the deployed Home hero so the navbar does not obscure Mohamed’s title or LinkedIn profile preview.
+- [x] Center Home, About, Projects, and Contact in the desktop navigation and remove the right-side Contact navbar control.
+- [x] Organize the portfolio’s visible image assets in a clearly named make-images asset collection and repair image references for Home, Projects, BagSense, and MediClean.
+- [x] Add an accessible dark mode with a visible theme switcher while preserving the portfolio’s clean visual identity.
+- [x] Add a Netlify SPA fallback rule so direct links to the portfolio’s React routes do not return a 404 page.
+- [x] Restore the approved portfolio design and consolidate the original CSS into index.css exactly, without changing selector order, values, responsive rules, or visual behavior.
+- [x] Strengthen the Home hero with Mohamed’s professional role and availability before the LinkedIn profile preview, while preserving the approved no-extra-buttons hero composition.
+- [x] Refine the portfolio’s visual balance so cloud-white and lavender remain dominant, while deep indigo is reserved for select emphasis moments.
+- [x] Upload the Full Stack Developer and Data Analyst PDF resumes as public portfolio assets.
+- [x] Add role-specific resume download buttons to both the Home and About pages.
+- [x] Review the uploaded CV and role-specific resumes for accuracy, relevance, and website-download suitability.
+- [x] Recommend which documents should be public downloads and which revisions are needed before publishing.
+- [x] Prepare a CV-ready list of the five current portfolio projects, separated into Development and Data Analytics with concise descriptions and technology stacks.
+- [x] Remove Tug of War: Mathematics and Data Analytics Learning Path from the Projects showcase and update the remaining project count.
+- [x] Analyze the NexEvent EMS repository and extract verified event-management features, technologies, and user flow.
+- [x] Create a code-built NexEvent card and detailed event-management case-study page with a GitHub link.
+- [x] Reset scroll position to the top whenever a project-detail page opens, so the project name and hero are visible first.
+- [x] Analyze the DriveX Premium Rental repository and extract verified rental features, technologies, and user flow.
+- [x] Create a code-built DriveX card and detailed rental case-study page with a GitHub link.
+- [x] Analyze the MediClean Hospital Data Cleaning repository and extract verified cleaning workflow, features, and SQL tools.
+- [x] Use the supplied MediClean image on the Projects card and detail-page hero without generating a replacement image.
+- [x] Add a dedicated MediClean case-study page with verified details and a GitHub link.
+- [x] Complete the E-Book App card and detail page using a code-built visual for reading, secure access, and library management because image generation was unavailable.
+- [x] Analyze the E-Book App repository while excluding the README’s Collaborators & Credits section entirely.
+- [x] Create an E-Book App project-summary visual and detailed page with no collaborator-credit content.
+- [x] Reduce the BagSense AI detail-page hero overlay so the generated project image is clearly visible behind the title.
+- [x] Use the BagSense project-summary image as the opening background on the BagSense AI detail page, with immediate project explanation and access actions.
+- [x] Replace the BagSense AI project-card animation with a generated image explaining bag-price prediction before visitors open the detail page.
+- [x] Analyze the BagSense AI Predictive Valuation Suite repository and extract verified project details from its README and public structure.
+- [x] Create a workflow visual for BagSense AI based on the verified project system.
+- [x] Add a dedicated BagSense AI project-detail page with features, technologies, workflow, and GitHub link.
+- [x] Redesign the Projects page into a visually rich showcase for Development Projects and Data Analytics Projects.
+- [x] Keep the two GitHub accounts distinct and link each project track to the correct account.
+- [x] Convert the Home-page LinkedIn label into a neutral button linked to Mohamed’s public LinkedIn profile.
+- [x] Ensure Mohamed’s name and the LinkedIn-profile preview are both visible without scrolling on the first desktop screen.
+- [x] Remove the large empty space above Mohamed Dahir Osman’s Home-page name treatment.
+- [x] Remove the Home-page role label above Mohamed’s name and reorder the second summary card to “Full Stack Development & Data Analysis.”
+- [x] Tighten the desktop header spacing between the Mohamed Dahir Osman brand and the navigation menu.
+- [x] Restore the portfolio’s accurate Computer Science and IT graduate status.
+- [x] Redesign the About-page skills section with recognizable icons for each technology.
+- [x] Add an AI Tools section that presents ChatGPT as occasional support and includes the other approved tools.
+- [x] Replace the About page with Mohamed’s approved introduction, AI-assisted problem-solving story, technical skills, opportunities, and personal note.
+- [x] Exclude separate Strengths and Career Goal sections from the About page.
+- [x] Remove Data Engineering and Business Intelligence claims and identify Mohamed accurately as a Computer Science and IT graduate, Full Stack Developer, and Data Analyst.
+- [x] Add mohameddahirosman57@gmail.com as the portfolio email contact.
+- [x] Replace all call controls with WhatsApp actions using +252 613040142.
+- [x] Add the Development Projects GitHub link: https://github.com/Mohamed28Dahir.
+- [x] Add the Data & Analytics Projects GitHub link: https://github.com/mohameddahir57.
+- [x] Remove the two Home-page hero buttons and move the LinkedIn profile preview upward into that space.
+- [x] Replace the Home-page hero title with “Mohamed Dahir Osman.”
+- [x] Revise Home, About, Projects, and Contact in the approved page-by-page flow.
+- [x] Replace the vertical signal-ledger layout with a multi-page Home, About, Projects, and Contact experience.
+- [x] Recreate the reference’s generous white header, rounded lavender hero surface, centered introduction, and embedded profile preview composition.
+- [x] Place a responsive preview of Mohamed Dahir Osman’s supplied LinkedIn profile screenshot in the home-page feature area.
+- [x] Update the public identity, degree, role, location, availability, and phone number using the details supplied by Mohamed.
+- [x] Validate the redesigned Home page and all new routes on desktop and mobile.
+
+- [x] Reframe the site as a data and technology portfolio while preserving the premium editorial feel.
+- [x] Present the professional summary, target roles, academic background, and practical skills.
+- [x] Add feature-rich project cards for analytics, mobile, web, and future GitHub projects.
+- [x] Create clear sections for certificates, CV/resume download links, and recruiter contact details.
+- [x] Add responsive, accessible interactions including filtering, contact actions, and a downloadable-profile area.
+- [x] Validate desktop and mobile views, then save a release checkpoint.
+
+## Personalization inputs to supply later
+
+- [x] Full professional name and preferred role title.
+- [x] GitHub profile and project repository links.
+- [x] LinkedIn profile, email, phone number, and city/country.
+- [ ] Certificate image/PDF files, if Mohamed later wants a certificate library.
+- [x] Project names, repository links, technical stacks, and project visuals where supplied.

@@ -1,0 +1,17 @@
+# Netlify deployment configuration for this React single-page application.
+# Direct requests such as /about and /projects/bagsense-ai must load index.html
+# so Wouter can render the matching portfolio route in the browser.
+
+[build]
+  command = "pnpm build"
+  publish = "dist/public"
+
+[[redirects]]
+  from = "/manus-storage/*"
+  to = "https://3000-ixfga1ept9thaxx1625l0-a5697c37.us5.manus.computer/manus-storage/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

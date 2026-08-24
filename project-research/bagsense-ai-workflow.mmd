@@ -1,0 +1,39 @@
+flowchart LR
+    subgraph INPUT[1 · Inputs & Training Data]
+      DATASET[Student Bag Price Dataset]
+      BAG[Bag characteristics<br/>material · brand · ergonomic features]
+    end
+
+    subgraph ENGINE[2 · Prediction Engine]
+      API[Flask API<br/>Python]
+      MODEL[Random Forest Regressor<br/>trained valuation model]
+    end
+
+    subgraph EXPERIENCE[3 · Web Management]
+      DASH[PHP + Bootstrap 5<br/>admin dashboard]
+      CHARTS[Chart.js<br/>pricing trend visuals]
+    end
+
+    subgraph STORAGE[4 · Persistent Records]
+      MYSQL[(MySQL / MariaDB<br/>prediction history · admin data)]
+    end
+
+    DATASET --> MODEL
+    BAG --> DASH
+    DASH --> API
+    API --> MODEL
+    MODEL -->|estimated bag value| API
+    API --> DASH
+    DASH --> MYSQL
+    MYSQL --> DASH
+    DASH --> CHARTS
+
+    classDef input fill:#E9E7FF,stroke:#756BE8,color:#252253,stroke-width:2px;
+    classDef engine fill:#24215D,stroke:#A9A3FF,color:#FFFFFF,stroke-width:2px;
+    classDef experience fill:#E9F6FF,stroke:#4C93C1,color:#163B56,stroke-width:2px;
+    classDef storage fill:#EAF5EF,stroke:#4D9A71,color:#1D4B32,stroke-width:2px;
+
+    class DATASET,BAG input;
+    class API,MODEL engine;
+    class DASH,CHARTS experience;
+    class MYSQL storage;
